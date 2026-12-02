@@ -188,6 +188,7 @@ Solutions are updated regularly
 | [0268-missing-number](https://github.com/Karthisha25/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Karthisha25/leetcode/tree/main/0367-valid-perfect-square/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Karthisha25/leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Karthisha25/leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Karthisha25/leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Karthisha25/leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Linked List
