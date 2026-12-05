@@ -1,12 +1,21 @@
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        HashMap<Integer, Integer> map= new HashMap<>();
-        for(int x=0; x<nums.length; x++){
-            if(map.containsKey(nums[x])){
-                return true;
+        int cnt=0;
+        HashMap<Integer,Integer> map= new HashMap<>();
+        for(int i=0;i<nums.length; i++){
+            if(!map.containsKey(nums[i])){
+                map.put(nums[i],1);
             }
-            map.put(nums[x],1);
+            else{
+                 cnt++;
+            }
+           
         }
-        return false;
+        if(cnt>=1){
+            return true;
+        }
+        else{
+            return false;
+        }
     }
 }
