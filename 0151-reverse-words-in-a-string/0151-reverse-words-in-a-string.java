@@ -1,11 +1,15 @@
 class Solution {
     public String reverseWords(String s) {
         s=s.trim();
-        String[] words=s.split("\\s+");
+        String[] words= s.split("\\s+");
+        Stack<String> st= new Stack<>();
         StringBuilder res= new StringBuilder();
-        for(int i=words.length-1;i>=0;i--){
-            res.append(words[i]);
-            if(i>0){
+        for(int i=0; i<words.length; i++){
+            st.push(words[i]);
+        }
+        while(!st.isEmpty()){
+            res.append(st.pop());
+            if(!st.isEmpty()){
                 res.append(" ");
             }
         }
